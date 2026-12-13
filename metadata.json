@@ -1,0 +1,6 @@
+{
+  "name": "Purno",
+  "description": "Offline-first notification listener and local message archive that preserves incoming and deleted chat notifications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

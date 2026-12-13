@@ -1,0 +1,76 @@
+<resources>
+    <string name="app_name">Purno</string>
+    <string name="notification_listener_label">Purno Message Saver</string>
+
+    <!-- Header & Status -->
+    <string name="status_listening">Listening</string>
+    <string name="status_paused">Access Needed</string>
+    <string name="storage_usage_format">%1$d / %2$d saved</string>
+    <string name="storage_usage_full_format">%1$d / %2$d messages saved</string>
+    <string name="cd_settings_button">Open settings</string>
+    <string name="cd_clear_search">Clear search query</string>
+    <string name="cd_back_button">Navigate back</string>
+    <string name="cd_empty_vault_illustration">Offline message vault illustration</string>
+
+    <!-- Search & Filters -->
+    <string name="search_placeholder">Search sender or message…</string>
+    <string name="filter_all">All</string>
+    <string name="filter_messenger">Messenger</string>
+    <string name="filter_whatsapp">WhatsApp</string>
+    <string name="filter_others">Others</string>
+
+    <!-- Permission & Battery Banners -->
+    <string name="permission_banner_title">Notification Access Required</string>
+    <string name="permission_banner_body">Allow Purno to read incoming chat notifications so deleted or unsent messages stay saved privately on your device.</string>
+    <string name="permission_banner_action">Enable Notification Access</string>
+    <string name="battery_banner_title">Keep Purno Running Reliably</string>
+    <string name="battery_banner_body">Disable battery optimization so Android does not pause notification capture in the background.</string>
+    <string name="battery_banner_action">Disable Optimization</string>
+    <string name="battery_banner_dismiss">Later</string>
+
+    <!-- Feed & Message Card -->
+    <string name="badge_unsent">Deleted by sender</string>
+    <string name="empty_title_listening">Waiting for incoming messages</string>
+    <string name="empty_body_listening">New notifications from WhatsApp, Messenger, Instagram, and Telegram will appear here automatically—even if deleted later.</string>
+    <string name="empty_title_permission">Turn on Notification Access</string>
+    <string name="empty_body_permission">Once enabled, Purno silently archives incoming messages locally with zero internet access.</string>
+    <string name="empty_title_filtered">No matching messages</string>
+    <string name="empty_body_filtered">Try adjusting your search query or switching app filters.</string>
+
+    <!-- Message Detail Sheet -->
+    <string name="detail_sender_label">Sender</string>
+    <string name="detail_app_label">Source App</string>
+    <string name="detail_time_label">Captured At</string>
+    <string name="detail_copy_action">Copy Message</string>
+    <string name="detail_delete_action">Remove</string>
+    <string name="detail_copied_toast">Message copied to clipboard</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">Vault Settings</string>
+    <string name="settings_storage_section">Local FIFO Storage</string>
+    <string name="settings_retention_title">Maximum Message Limit</string>
+    <string name="settings_retention_subtitle">When full, the oldest message is automatically removed so the newest stays at the top.</string>
+    <string name="settings_clear_all">Clear All Saved Messages</string>
+    <string name="settings_clear_dialog_title">Clear all saved messages?</string>
+    <string name="settings_clear_dialog_body">This permanently removes all %1$d preserved messages from this device. This action cannot be undone.</string>
+    <string name="settings_clear_confirm">Clear All</string>
+    <string name="settings_cancel">Cancel</string>
+    <string name="settings_system_section">Reliability &amp; Permissions</string>
+    <string name="settings_notif_access_title">Notification Access</string>
+    <string name="settings_notif_access_granted">Active — capturing supported chat apps</string>
+    <string name="settings_notif_access_denied">Disabled — tap to open system settings</string>
+    <string name="settings_battery_title">Battery Optimization</string>
+    <string name="settings_battery_unrestricted">Unrestricted — background service protected</string>
+    <string name="settings_battery_restricted">Optimized — tap to disable for reliable capture</string>
+    <string name="settings_privacy_section">Offline Privacy Guarantee</string>
+    <string name="settings_privacy_body">Purno requests no internet permission and performs no cloud backups. Every notification stays strictly inside your device\'s local database.</string>
+    <string name="settings_supported_apps_title">Monitored Apps</string>
+    <string name="settings_supported_apps_list">WhatsApp • WhatsApp Business • Messenger • Instagram • Telegram</string>
+
+    <!-- App Labels -->
+    <string name="app_label_whatsapp">WhatsApp</string>
+    <string name="app_label_messenger">Messenger</string>
+    <string name="app_label_instagram">Instagram</string>
+    <string name="app_label_telegram">Telegram</string>
+    <string name="app_label_other">Chat App</string>
+</resources>
